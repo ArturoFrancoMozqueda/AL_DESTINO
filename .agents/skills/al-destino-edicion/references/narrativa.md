@@ -4,6 +4,18 @@ Fuente: preferencias de Arturo registradas en el repositorio y encargo del 14 de
 
 Arturo eligió [este video como referencia](referencia-video.md) y pide acabado profesional y elegante. Incluir entre las opciones una apertura visual de lugar + momento real de la pareja + contexto a cámara cuando haya cobertura. El muestreo no midió su duración ni justifica forzar un hook verbal o copiar la secuencia del referente. Elegir según el material y la pregunta del episodio.
 
+## Varios videos de una carpeta
+
+Preferencia de Arturo del 14 de diciembre de 2026. Buscar historias diferentes en el material y variar cómo se cuentan. Las decisiones de montaje que siguen son propuestas.
+
+1. Tras [explorar la carpeta](cobertura.md), agrupar momentos por lo que sucede. En cada grupo buscar una intención, algo que cambie y una consecuencia visible o audible. Reunir la conversación de un archivo con la acción de otro cuando la relación esté comprobada. Mantener visitas distintas en su contexto.
+2. Comparar las historias candidatas en una tabla breve. Por pieza incluir pregunta, primera imagen o frase, momento decisivo, desenlace o matiz, archivos con entrada/salida de origen y formato que permite ver la acción. Identificar por separado cualquier dato o toma que falte.
+3. Leer las propuestas seguidas, sin sus títulos. Si se contestan con la misma escena y la misma conclusión, fusionarlas o buscar otra línea en el material. Comparar también aperturas, chistes, planos de apoyo, rótulos y cierres. Reservar la mejor reacción para la pieza que la explica. Justificar un tramo repetido si cumple otra función o se pidió adaptar la misma historia.
+4. Si piden varios videos sin cantidad, elegir los que tengan sustento independiente. Si faltan historias para la cantidad solicitada, revisar primero intervalos poco explorados y conversaciones con contexto. Entregar las piezas viables y concretar qué falta. Una versión recortada para otra red cuenta como variante de su historia.
+5. Para montar, asignar a cada pieza del episodio su `variant_id` y plan. Compartir el inventario y la exploración con `source_coverage_reference`. Usar `source_variant_id` sólo si deriva de otro montaje. Registrar pregunta, selecciones y contribución de cada bloque en `story_question`, `selections` y `story_beats`. Aplicar la especialización de cada formato. Al terminar, reproducir las aperturas y los finales en sucesión para descubrir repeticiones.
+
+Ejemplo hipotético de hotel. Un recorrido puede resolver cómo se vive la llegada usando el trayecto y la primera entrada. Una comparación de desayunos necesita elecciones y opiniones atribuibles. Un tercer video sobre un consejo práctico necesita una situación que lo demuestre. Si sólo hay más vistas del vestíbulo, usarlas como apoyo del recorrido.
+
 ## La historia antes del recorrido
 
 Definir en una frase qué queremos descubrir y por qué le importa a quien nos acompaña. Seleccionar momentos que sostengan esa pregunta y el vínculo de Arturo/Liz con el lugar. El episodio puede respetar el orden de la visita o agrupar por temas; informar saltos cuando cambien la comprensión. Un recorrido de habitaciones sin propósito puede resumirse.

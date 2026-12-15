@@ -26,6 +26,12 @@ Tras explorar el material y elegir la historia, preparar las copias de calidad s
 
 Comprobar fuente real, tamaños, fondos, transparencia, separación de audio, curvas y búsqueda por tiempo. Tras cambiar duración/orden de clips, revisar todos los tiempos de las otras pistas: no asumir ripple. Usar la preview para verificar imagen, reproducción/escucha para sincronía, exportación para entrega y reapertura para persistencia. Publicar/subir contenido requiere la instrucción expresa correspondiente.
 
+## Llevar un enlace de escena a Clipo
+
+Comprobar qué transiciones expone la sesión y cómo se aplican. En el código local de Clipo revisado el 14 de diciembre de 2026 (`6fba47c`, `src/visuals.ts`, `src/components/VisualPanels.tsx` y `src/engine.ts`), la unión pertenece al clip saliente. Para los [enlaces propuestos](visual.md#transiciones-entre-tomas), buscar Fundido, Empujar con dirección, Barrido o Zoom según el plano. Confirmar controles reales del MCP antes de enviar parámetros.
+
+En esa versión, el cruce se centra en el corte y puede sostener un fotograma si falta metraje. En un fundido de 0.4 s a velocidad normal, revisar 0.2 s extra después de la salida y antes de la entrada en las fuentes. Al variar la velocidad, ajustar el margen de origen de cada toma. Comprobar que el margen no recupere un gesto descartado. Si falta, mover el corte dentro de la acción, acortar la transición o usar el enlace alternativo. Escuchar el cambio de ambiente por separado porque el cruce de imagen puede reproducir el segundo clip silenciado.
+
 ## Comprobar avance de imagen en la exportación
 
 La decodificación sin errores, duración, hash y capturas aisladas no prueban que la imagen avance: un MP4 válido puede contener fotogramas repetidos, bucles o tirones. Revisar temporalmente cada fragmento usado y sus enlaces en el archivo entregado, además de entradas/salidas gráficas y los tramos con fallos previos. Verificar resolución/fps reales con metadata, independientemente del nombre del preset. Imagen, sincronía, escucha y reapertura son comprobaciones distintas.

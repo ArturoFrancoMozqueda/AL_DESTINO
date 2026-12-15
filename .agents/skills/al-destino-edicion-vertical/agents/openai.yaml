@@ -1,6 +1,6 @@
 interface:
   display_name: "AL DESTINO · Vertical"
-  short_description: "Hooks, ritmo dinámico y montaje vertical para redes"
-  default_prompt: "Usa $al-destino-edicion-vertical para preparar una pieza de AL DESTINO para redes con hook claro, historia propia, ritmo dinámico y acabado profesional."
+  short_description: "Historias verticales con apertura y ritmo propios"
+  default_prompt: "Usa $al-destino-edicion-vertical para sacar de esta carpeta varios videos con historias y arranques distintos."
 policy:
   allow_implicit_invocation: true

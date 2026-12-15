@@ -1,6 +1,6 @@
 interface:
   display_name: "AL DESTINO · Edición"
-  short_description: "Base compartida de marca, cobertura y MCP"
-  default_prompt: "Usa $al-destino-edicion para preparar la dirección común del montaje y aplicar la skill vertical u horizontal según el formato solicitado."
+  short_description: "De una carpeta de clips a historias diferentes"
+  default_prompt: "Analiza los clips de esta carpeta y encuentra historias distintas con $al-destino-edicion."
 policy:
   allow_implicit_invocation: true

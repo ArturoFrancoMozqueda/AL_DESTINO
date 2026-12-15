@@ -24,6 +24,17 @@ Para márgenes y texto, usar primero `marca/tokens/brand_tokens.json` como guía
 
 Revisar música y sonidos para la cuenta, el uso y el destino concretos al elegirlos. Un permiso limitado a una biblioteca/plataforma no se extiende por copiar el audio a un maestro. Un sonido sin verificar puede quedar pendiente mientras se entrega el montaje con voz/ambiente o una alternativa documentada. Esto no exige publicar ni subir el video para probarlo.
 
+## Efectos visuales y sonoros
+
+Durante la pasada de acabado, buscar en bibliotecas de stock los efectos visuales y sonoros que ayuden al hook, a un cambio de momento o a un énfasis. Reutilizar primero los archivos ya documentados que encajen; cuando falte uno, consultar estas fuentes, sin limitarse a los presets del editor:
+
+- **SFX:** [Mixkit](https://mixkit.co/free-sound-effects/) como primera opción para whooshes, clics, impactos suaves y acentos; [Freesound](https://freesound.org/) para sonidos específicos, seleccionando sólo archivos CC0 según [la política común de SFX](../../al-destino-edicion/references/montaje.md#efectos-gratuitos-preferidos). Mantener allí la política de licencias y comprobantes, sin duplicarla.
+- **Efectos visuales:** [FootageCrate / ProductionCrate](https://footagecrate.com/) para transiciones, overlays y acentos de motion; [overlays de Mixkit](https://mixkit.co/free-stock-video/overlay/) como alternativa. Priorizar recursos gratuitos y comprobar la ficha, el acceso y la licencia concreta: [condiciones de ProductionCrate](https://app.productioncrate.com/questions-answers.html) y [licencias por tipo de Mixkit](https://mixkit.co/license/). El catálogo puede combinar recursos gratuitos y de pago o licencias diferentes; una página accesible no acredita permiso de uso del archivo.
+
+Descargar sólo lo seleccionado para una función editorial. Comprobar resolución, recorte vertical, transparencia o método de composición y compatibilidad real con el editor elegido; una plantilla de otro editor no es un efecto listo para importar. Probar el recurso sobre la toma, ajustar intensidad/duración y sincronizarlo con el evento. El stock complementa el metraje y el kit de marca: no sustituye el logo original ni simula una acción, reacción o visita propia.
+
+Registrar archivo/autor, URL de ficha y licencia, fecha y comprobante privado, función, tiempos y elemento aplicado en `graphics` o `audio`, según corresponda. Guardar archivos y recibos fuera de Git conforme al flujo de medios. Verificar los FX visuales en reproducción y los SFX por escucha; si falta acceso, licencia o compatibilidad, dejar el recurso pendiente y continuar con una alternativa disponible. Fuentes consultadas el 18 de noviembre de 2026; verificar de nuevo la ficha al seleccionar cada recurso.
+
 ## Fuentes contrastadas el 18 de noviembre de 2026
 
 Las siguientes fuentes aportan criterio creativo. La aplicación a AL DESTINO es una propuesta editorial; ninguna verifica la eficacia de una pieza propia ni fija un número obligatorio de cortes o segundos.

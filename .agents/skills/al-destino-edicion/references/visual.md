@@ -74,6 +74,19 @@ Easing creativo deseado de entrada: ease-out; salida: ease-in. La equivalencia d
 
 ## Transiciones entre tomas
 
+Para un acabado premium, elegir los cambios de escena que merecen un enlace visible. Ver la salida y la entrada juntas, localizar el gesto, dirección o sonido que las une y probar el enlace sobre el material. Para un montaje solicitado, aplicarlo y revisar el cruce a velocidad normal. Alternar con cortes limpios para que los efectos tengan intención.
+
+| Lo que se ve en los clips | Ensayo de montaje | Si el editor carece del control |
+|---|---|---|
+| Una puerta, columna o persona cubre la cámara | Ocultar el corte en el instante de mayor cobertura y revelar el nuevo lugar en la misma dirección. Probar barrido siguiendo el borde si coincide. | Cortar sobre el objeto y anticipar el ambiente de destino si hay pista independiente. |
+| Dos recorridos con desplazamiento lateral | Hacer coincidir dirección y velocidad aparente. Probar un empuje corto al acelerar y dejar que el segundo movimiento termine. | Enlazar en pleno movimiento y conservar un punto de atención estable. |
+| Plano general y detalle del mismo objeto | Centrar el objeto en posiciones equivalentes. Ensayar un acercamiento suave que se detenga antes del texto o reacción. | Cambiar la escala con un corte por correspondencia. |
+| Cambio de hora o pausa de paisaje | Fundir entre composiciones compatibles y dejar entrar el sonido de la escena siguiente. | Usar un plano de paso propio o una elipsis breve. |
+
+Revisar con sonido y en silencio. Si aparecen caras dobles, bordes vacíos, una pausa involuntaria o se pierde una palabra, ajustar el punto de corte antes de alargar el efecto. Escuchar si el propio ambiente ya da el acento. Registrar el enlace elegido en `timeline.transition_to_next` y la adaptación efectivamente aplicada.
+
+### Recursos de referencia
+
 | Recurso | Propuesta de uso | Punto de partida |
 |---|---|---|
 | Corte directo | Cambio de encuadre/acción/idea dentro de la experiencia. | Sin efecto. Elegir el fotograma por continuidad. |

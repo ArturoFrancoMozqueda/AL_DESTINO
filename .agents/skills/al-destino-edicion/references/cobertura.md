@@ -4,13 +4,19 @@ Arturo pide que los archivos grandes también entren en la exploración y que el
 
 ## Inventario y alcance de la revisión
 
+Si llega una ruta, comprobar acceso desde el equipo activo. Incluir las subcarpetas del encargo. Identificar originales, tomas de apoyo y audio aparte. Revisar duplicados, proxies y exports antes de contar tomas por separado. Si la ruta pertenece a otro equipo, buscar el índice local del episodio y pedir sólo la ubicación accesible que falte.
+
+Para una exploración local permitida, desde la raíz de AL_DESTINO ejecutar `python3 scripts/explorar-clips.py "RUTA"` o `py -3 scripts/explorar-clips.py "RUTA"` en Windows. El script devuelve la ruta de un índice privado temporal y, si están disponibles FFmpeg y ffprobe, prepara fotogramas distribuidos por clip. Revisar el índice, abrir las imágenes y escuchar los fragmentos candidatos en los originales. Comprobar archivos omitidos o con errores. En modo exclusivo MCP usar sus herramientas de lectura.
+
+Usar las rutas relativas y tamaños del índice para localizar cada fuente y cotejarla con el inventario previo. Reutilizar los IDs del episodio. Ante versiones diferentes de una toma, comprobar contenido y tiempos antes de heredar selecciones. Reservar las rutas y muestras para uso local. Registrar en el plan sólo la evidencia que realmente se revisó.
+
 Registrar cada archivo solicitado: identificador editorial, nombre/ruta local, duración y metadata que se pudo verificar, disponibilidad y momentos requeridos por el usuario. Separar archivo ausente, importación fallida, material pendiente de explorar y descarte editorial. Un archivo rechazado por tamaño sigue pendiente; no desaparece de la selección sin explicación.
 
 Reutilizar la cobertura del episodio cuando corresponda. Si el encargo es recortar una escena ya localizada, trabajar sobre ese tramo y sus límites; no analizar otra vez todo el viaje. Al incorporar material nuevo o buscar momentos aún no localizados, ampliar la exploración a los archivos pertinentes.
 
 ## Explorar antes de elegir
 
-Para material pesado, preferir una representación ligera de toda su duración, cuando el MCP y la autorización permitan crearla. Conservar original, correspondencia temporal y capacidad de volver a él. Tamaño reducido y duración completa son propiedades distintas: convertir los primeros segundos no explora el resto.
+Para material pesado, preferir una representación ligera de toda su duración cuando sea posible. Conservar original y correspondencia temporal. Si el clip contiene varias escenas o conversaciones, ampliar la exploración por intervalos. Las cinco imágenes iniciales del script sólo orientan la búsqueda. Registrar como pendientes los tramos que sigan sin explorar.
 
 Hacer una pasada orientativa distribuida por el archivo: imagen, cambios de escena, acciones/personas y audio o transcripción con tiempos de origen. Una hoja de fotogramas o ASR puede acelerar la búsqueda, pero no sustituye observar una acción ni escuchar una palabra dudosa. Examinar con más detalle los candidatos, cambios, intervalos ambiguos y momentos pedidos. No concentrarse sólo en inicio o centro.
 

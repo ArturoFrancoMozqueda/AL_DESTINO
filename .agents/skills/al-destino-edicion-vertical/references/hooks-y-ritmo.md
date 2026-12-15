@@ -48,6 +48,12 @@ Tras el armado, revisar cada bloque preguntando qué recibe el espectador que no
 
 Una interrupción de patrón tiene función cuando cambia la necesidad de atención: ver de cerca lo que se prueba, oír el sonido real, leer un dato o descubrir otra perspectiva. Elegir la herramienta de menor complejidad que lo consiga. Un corte directo, una pausa de música o una mirada sostenida pueden bastar. La intensidad puede subir durante exploración o traslado y aflojar para una reacción significativa.
 
+## Comparar selecciones de una serie
+
+Cuando haya varios planes del mismo episodio con los mismos IDs de fuente, revisar los tramos compartidos antes de cerrar la serie. Si se permite ejecución local, desde la carpeta de esta skill ejecutar `python3 scripts/comparar-selecciones.py "RUTA_PLAN_A" "RUTA_PLAN_B"` y añadir los demás planes al mismo comando. Usar rutas absolutas a los planes. En Windows usar `py -3`.
+
+El informe compara los tiempos de los originales usados por `timeline`. Si falta el armado, compara las selecciones candidatas y lo indica. Una coincidencia ubica dos selecciones para mirar juntas. Revisar qué cuentan antes de cambiar el corte. Una toma de ubicación puede ser necesaria en varias piezas. Una réplica idéntica como remate de dos historias distintas merece buscar otro cierre. Ángulos separados de la misma acción pueden repetir la historia aunque sus intervalos sean diferentes.
+
 ## Ejemplo de transformación hipotética
 
 Si existen planos de una panadería, ambos probando un producto y una opinión posterior, una propuesta sería: abrir en la acción de probar o en un detalle relevante → indicar producto/lugar con datos confirmados → mostrar la prueba y la conversación que la explica → terminar en su conclusión real. Condensar llegada y vitrina según lo que aporten. La reacción de Liz sigue vinculada al producto que probó; una imagen cercana de Arturo con pan en la mano no demuestra un bocado. No escribir un elogio que no conste ni exigir una puntuación para cerrar.

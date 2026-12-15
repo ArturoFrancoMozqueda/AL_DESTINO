@@ -17,13 +17,17 @@ Repositorio para investigar, crear, editar y revisar contenido. **BORRADOR · ma
 | Planes locales y restaurantes | [Skill local](.agents/skills/al-destino-local/SKILL.md) |
 | Alojamientos Airbnb | [Skill Airbnb](.agents/skills/al-destino-airbnb/SKILL.md) |
 | Hoteles de playa | [Skill hoteles](.agents/skills/al-destino-hoteles-playa/SKILL.md) |
-| Dirección compartida, cobertura, marca y ejecución MCP | [Base de edición](.agents/skills/al-destino-edicion/SKILL.md) |
+| Analizar una carpeta, encontrar historias distintas y editar en Clipo o CapCut | [Base de edición](.agents/skills/al-destino-edicion/SKILL.md) |
 | Pieza vertical: historia autónoma, reencuadre y lectura móvil | [Edición vertical](.agents/skills/al-destino-edicion-vertical/SKILL.md) |
 | Pieza horizontal: experiencia, continuidad y ritmo por bloques | [Edición horizontal](.agents/skills/al-destino-edicion-horizontal/SKILL.md) |
 | Identidad y reglas gráficas | [Manual](marca/manual.md), [tokens](marca/tokens/brand_tokens.json), [mapa de marca](marca/LEEME.md) |
 | Evaluar esfuerzo y resultados propios | [Plantilla de resultados](resultados/plantilla-episodio.json) |
 
-Arturo desarrolla Clipo y su MCP. El paquete editorial define qué montar y qué recursos aplicar; la conexión se comprueba al ejecutar una tarea. La disponibilidad de un gráfico o APNG no garantiza que un editor lo reproduzca correctamente.
+Ejemplo de encargo desde el equipo que tiene los clips o desde una sesión remota conectada a él
+
+> Usa $al-destino-edicion con la carpeta «ruta de la visita». Encuentra las historias que se sostengan por sí mismas. Monta un vlog y dos verticales en Clipo si hay material. Varía los arranques y los finales. Cuida las transiciones y la voz.
+
+Para continuar un editable entre Mac y celular, consultar [CapCut y sincronización](.agents/skills/al-destino-edicion/references/capcut-standard.md#continuar-entre-mac-y-celular). En la computadora con Clipo, verificar su MCP antes de aplicar el plan. La disponibilidad de un gráfico o APNG no garantiza que un editor lo reproduzca correctamente.
 
 Elegir por orientación real, no sólo por plataforma o duración. Ambas skills conservan la cobertura de clips grandes y reutilizan la misma marca. Las variantes de una experiencia se enlazan dentro del mismo episodio; se producen sólo los formatos solicitados.
 

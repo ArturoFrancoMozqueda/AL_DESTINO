@@ -55,7 +55,7 @@
     },
     {
       "id": "edicion-video",
-      "purpose": "Base común de marca, cobertura de medios, historia y ejecución MCP; dirección compartida y selección de formato.",
+      "purpose": "Explorar una carpeta de clips, elegir historias distintas y coordinar formatos y montaje en Clipo o CapCut.",
       "skill": ".agents/skills/al-destino-edicion/SKILL.md",
       "read": ["marca/recursos.json", "produccion/automatizacion/plantilla-plan-montaje.json"],
       "output_directory": "produccion/episodios"

@@ -30,6 +30,8 @@ Música opcional, con archivo y licencia registrados. Elegirla por función de l
 
 Elegir o generar música después de estabilizar el montaje de la historia. Dimensionarla por los tramos donde cumple una función; no generar una pista larga sólo por la duración máxima que se mencionó al empezar. Reutilizar material válido cuando encaje.
 
+Comparar diálogo a cámara y voz en off por sonoridad percibida y, si hay medición, sobre tramos de voz representativos. Revisar después la mezcla completa con música, ambiente y efectos. Si un clic o impacto sobresale, buscar el mismo sonido en el clip fuente, en clips compuestos y en pistas independientes. Corregir el solapamiento involuntario y volver a escuchar y medir la salida. Si se reemplaza audio, comprobar alineación con la toma y sincronía de boca al inicio y al final de los tramos intervenidos.
+
 ### Efectos gratuitos preferidos
 
 Instrucción de Arturo del 16 de noviembre de 2026: usar SFX cuando aporten a la edición, tanto horizontal como vertical, sin pedir autorización de nuevo para cada efecto ni imponer una cuota. Reutilizar primero un archivo ya documentado si encaja; para nuevas búsquedas:

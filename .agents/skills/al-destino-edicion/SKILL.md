@@ -1,61 +1,43 @@
 ---
 name: al-destino-edicion
-description: "Definir la dirección de edición y preparar recursos de AL DESTINO cuando el formato no esté definido. También aporta la base compartida a las skills de montaje horizontal y vertical."
+description: "Analizar una carpeta de clips de AL DESTINO y encontrar una o varias historias. Usar para videos en varios formatos, formato por decidir, dirección común, recursos o continuidad entre Clipo y CapCut."
 ---
 
 # Edición de AL DESTINO · Base común v0.7 · BORRADOR
 
 Preparar la edición de AL DESTINO con conversación natural, momentos reales y acabado profesional y elegante. Los montajes y recursos conservan su estado de revisión; esta guía no los aprueba.
 
-## Elegir formato
+## Empezar por el encargo
 
-- Pieza vertical: [edición vertical](../al-destino-edicion-vertical/SKILL.md).
-- Pieza horizontal: [edición horizontal](../al-destino-edicion-horizontal/SKILL.md).
-- Ambos formatos: aplicar cada especialización a su variante, compartiendo inventario, cobertura y recursos del episodio.
-- Dirección común o formato aún no definido: trabajar desde esta base. Inferir orientación cuando el encargo sea claro y resolverla antes de ejecutar un encuadre que dependa de ella; no deducirla sólo de la plataforma.
-
-Si ya se cargó una especialización, conservarla: leer esta base no inicia otro enrutamiento ni exige el otro formato. Aspecto, duración y plataforma son decisiones distintas.
+- **Carpeta o varios videos.** Leer [cobertura](references/cobertura.md) y [selección de historias](references/narrativa.md#varios-videos-de-una-carpeta). Explorar el material una vez y elegir historias antes de fijar duración y encuadre. Si pide editar, ejecutar las piezas que sostenga el material dentro del alcance pedido. Si pide ideas o diagnóstico, entregar los hallazgos con tiempos.
+- **Proyecto existente.** Retomar la última versión identificada y probar el cambio en una copia. Conservar intención, orden, duración, voces y estilo salvo donde el encargo requiera intervenir. Para un retoque puntual ir directamente a la sección pertinente.
+- **Formato.** Aplicar [horizontal](../al-destino-edicion-horizontal/SKILL.md) o [vertical](../al-destino-edicion-vertical/SKILL.md) a cada pieza. Si ya se entró por una de ellas, continuar allí tras leer esta base una vez. Inferir el formato por el encargo y el material. Si queda abierto, proponer el que mejor muestre la acción y resolver sólo las dudas que condicionen el montaje.
+- **Editor.** Respetar el editor solicitado o el del proyecto existente. Para una pieza nueva que deba seguir editándose en Mac y celular, preferir CapCut con sincronización comprobada. Para el equipo con Clipo, usar sus capacidades disponibles. Consultar [Clipo](references/clipo.md) o [CapCut y Standard](references/capcut-standard.md) al aplicar el montaje. Si el editor solicitado está desconectado, avanzar con la selección y el plan accesibles y concretar el punto de reanudación.
 
 ## Contexto y fuentes
 
 Resolver la raíz de AL_DESTINO desde el encargo o la ubicación de la fuente; una copia instalada indica su repositorio de origen. Leer `AGENTS.md`, `contexto/vision-y-preferencias.md` y `contexto/perfil.json`; consultar `contexto/decisiones.md` ante contradicciones. Las rutas entre comillas invertidas se resuelven desde esa raíz. Marca vigente en `marca/manual.md` y `marca/tokens/brand_tokens.json`.
 
-El [índice común de recursos](../../../marca/recursos.json) une logos, ambas animaciones existentes, fuentes, ilustraciones, iconos, componentes y motion propuesto con IDs estables. La [mesa del kit editorial](../../../marca/exportaciones/video-v04/index.html) contiene likes, ubicación y firma en PNG sin placa; las ilustraciones v03 son opcionales; el [módulo v01](../../../marca/video/v01/index.html) conserva componentes/motion de referencia. Aplicar `visual.md` antes de elegir o preparar rótulos; las muestras con corchetes son mockups. Usar `motion.logo.horizontal`/`motion.logo.circular` para localizar las animaciones originales. No confundir `archivo_disponible` con compatibilidad en Clipo, ni `especificacion_sin_render` con animación implementada. Copiar sólo esta carpeta de skill no incluye los recursos de marca del repositorio.
+## Referencias según la tarea
 
-## Elegir la parte del trabajo
+- Para armar la historia, usar [narrativa](references/narrativa.md). Consultar la [evidencia de referentes](references/referencia-video.md) al contrastar una decisión de estilo.
+- Para continuidad, sonido, subtítulos y color, usar [montaje](references/montaje.md). Conservar quién habla, la causa de cada reacción y los matices de Arturo y Liz. Señalar lagunas de cobertura. Proteger datos personales y ubicaciones privadas.
+- Para un acabado cuidado, después del armado narrativo [diseñar los enlaces entre escenas](references/visual.md#transiciones-entre-tomas). Insertar los recursos elegidos en el montaje solicitado, revisar su movimiento completo y escuchar los acentos sobre el diálogo. Registrar tiempos, motivo y adaptación en `timeline`, `graphics` y `audio`.
+- Para gráficos, consultar [lenguaje visual](references/visual.md) e [índice de marca](../../../marca/recursos.json). Verificar estado, texto real, transparencia y compatibilidad sobre la toma. Reutilizar los renders adecuados y recurrir a HyperFrames sólo al crear o renderizar composiciones. Para lugares y cuentas aplicar [rótulos y capturas reales](references/rotulos-mapas.md).
+- Para propuestas de dirección o recursos, presentar opciones concretas y su estado. Entregar fuente y exportación cuando corresponda.
 
-- Contrastar la dirección con el referente declarado: [observaciones parciales y adaptación](references/referencia-video.md). Leer sólo si ayuda a una decisión de estilo; no es un requisito para cada montaje.
-- Historia, apertura y estructura: [narrativa y hooks](references/narrativa.md).
-- Con material real nuevo, inventario completo, exploración de clips grandes y selección por historia: [cobertura y selección](references/cobertura.md).
-- Selección, ritmo, continuidad, sonido y color: [montaje](references/montaje.md), incluidas las fuentes preferidas de SFX gratuitos, Mixkit y Freesound CC0, y su registro de licencia.
-- Crear o colocar recursos, transiciones y movimientos: [lenguaje visual](references/visual.md) y catálogo del kit.
-- Preparar un rótulo de lugar, una cuenta social o capturas reales de Google Maps/Instagram: [búsqueda, captura y presentación](references/rotulos-mapas.md). La frecuencia de estos insertos en horizontal la define su especialización.
-- Ejecutar un montaje en Clipo: [uso del MCP](references/clipo.md), sólo cuando la tarea pida aplicarlo. No asumir herramientas, IDs o capacidades a partir de los nombres de este paquete.
+## Retomar el trabajo en otro equipo
 
-Para brainstorming, mostrar opciones concretas y conservar la elegida y las pendientes. Para recursos, entregar fuente y exportación con estado y catálogo; no exigir grabaciones para definir un icono o movimiento.
+Reutilizar el episodio y sus documentos según el [flujo de producción](../../../produccion/flujo.md). Conservar un proyecto editable de referencia por pieza. Para pasar de equipo, ubicar el mismo material por ID y ruta relativa, verificar duración y encuadre y resolver las rutas privadas en `*.local.json`. Verificar que el equipo que ejecuta la tarea pueda abrir la carpeta, incluso si la instrucción llega desde el teléfono.
 
-## Preparar una preedición
+Usar el [plan de montaje](../../../produccion/automatizacion/plantilla-plan-montaje.json) como registro portable de las decisiones. Al cambiar de editor, recuperar de `selections` los tiempos de origen y de `timeline` el orden, velocidad y enlaces. Conservar textos, audio, gráficos y referencias al original. Comprobar el intercambio con una escena antes de dar por transferidas las capas. Si se requiere reconstrucción, trabajar en una copia y cotejarla con la versión anterior. Una muestra en MP4 sirve para comparar.
 
-Reutilizar `produccion/plantillas/brief.md`, `guion-flexible.md`, `lista-de-tomas.md` y `edicion.md`, sin duplicarlas. Seguir el [flujo compartido](../../../produccion/flujo.md): un episodio/ID, metadatos e índice, documentos solicitados y referencias a recursos comunes. Los medios pesados y rutas personales se mantienen fuera de Git. Antes de actuar sobre un archivo existente, inspeccionarlo.
+## Entregar cada pieza
 
-Guardar los videos exportados según [ubicación de exportaciones finales](../../../produccion/flujo.md#ubicación-de-exportaciones-finales), fuera del repositorio y de las carpetas de skills. Las skills contienen instrucciones y referencias; los recursos gráficos reutilizables mantienen su ubicación en `marca/`.
-
-Con material real, entregar historia, apertura, selección con archivo/in/out/motivo y plan de montaje según el encargo. Usar la [plantilla de plan](../../../produccion/automatizacion/plantilla-plan-montaje.json); `null` expresa pendiente. La referencia de cobertura define inventario, exploración y `story_beats`; la de Clipo define tiempos de origen, prueba representativa y aplicación real. No duplicar esos procedimientos aquí.
-
-Conservar el contexto de acciones, reacciones y hablantes. No inventar experiencias ni usar imágenes generadas como si fueran propias. Si falta cobertura, adaptar la historia o registrar el pendiente. Atribuir opiniones a quien las expresa; los datos gráficos necesitan fuente y fecha. Proteger direcciones, documentos, placas y datos del hogar.
-
-Usar gráficos para localizar, aclarar o comparar; cada pieza debe tener una razón. La entrada del logo no es una intro obligatoria. Los rangos de tiempos y presets del kit son propuestas editables, no cuotas ni fórmulas de retención.
-
-Después de montar, verificar la historia completa con audio, sincronía, lectura, continuidad, datos y privacidad. Comparar preview y exportación; guardar y reabrir antes de afirmar persistencia. Distinguir «plan preparado», «aplicado», «verificado por muestras» y «revisión continua»; identificar en cuál hubo escucha real o sólo ASR. Dejar una lista concreta de correcciones para Liz. Registrar tiempo editorial, desarrollo técnico y esperas por separado cuando se midan; marcar lo no medido, sin convertir tiempo de agente en horas conjuntas.
-
-## Dependencias según la tarea
-
-- Dirección y plan: repositorio, contexto y referencias pertinentes; no requieren conexión con un editor.
-- Montaje en Clipo: MCP disponible y estado/capacidades actuales, según `references/clipo.md`. Arturo desarrolla el editor; esta skill no autoriza desarrollarlo ni instalar herramientas. Sin conexión, entregar el plan y declarar lo no aplicado.
-- Crear o renderizar composiciones animadas: skill `hyperframes` y sus dependencias sólo para esa tarea. Colocar recursos existentes no exige regenerarlos.
-- Capturar Google Maps o Instagram: búsqueda web y acceso real al sitio mediante las capacidades de navegador disponibles. Seguir las instrucciones de la herramienta de captura; un resultado de búsqueda sólo ayuda a descubrir la ficha o cuenta. Sin acceso a la página, dejar la captura pendiente y continuar el resto.
-- Obtener SFX: acceso a la ficha y licencia de Mixkit o Freesound CC0; son bibliotecas web, no dependencias MCP. No instalar ni asumir una API para descargarlos.
+- Guardar y reabrir el proyecto correcto. Verificar medios y tiempos de todas las pistas al cambiar el orden o la duración. Comprobar voz, lectura, datos, continuidad y privacidad con reproducción y escucha. Dejar el editable abierto cuando se solicite.
+- Para una exportación, usar la [ubicación externa](../../../produccion/flujo.md#ubicación-de-exportaciones-finales). Contrastar [calidad con las fuentes](references/montaje.md#calidad-de-fuente-a-entrega) y [avance de imagen](references/clipo.md#comprobar-avance-de-imagen-en-la-exportación) en el archivo entregado. Si sólo se pide el proyecto, dejar la exportación final pendiente.
+- Indicar por pieza qué se planificó, aplicó, revisó por muestras o reprodujo de principio a fin con audio. Registrar el alcance en `review`, las dudas con tiempo para Liz y los pendientes de reanudación. Cuando se midan, distinguir tiempo editorial, desarrollo y esperas.
 
 ## Mantener el paquete
 
-La fuente mantenida de las tres skills de edición está en `.agents/skills/`; generar las copias personales con `py -3 -X utf8 scripts/sincronizar-skills-edicion.py --write` y comprobarlas con `--check`. No editarlas por separado. Actualizar decisiones sólo con instrucciones expresas; los hallazgos de una prueba van en su episodio. Validar el repositorio con `py -3 -X utf8 scripts/validar.py` y ejecutar el validador de skill-creator cuando sus dependencias estén disponibles.
+Mantener las tres fuentes en `.agents/skills/`. En cada equipo ejecutar `python3 scripts/sincronizar-skills-edicion.py --write`, verificar con `--check` y validar con `python3 scripts/validar.py`. En Windows usar `py -3 -X utf8` en lugar de `python3`. Ejecutar también el validador de skill-creator cuando estén disponibles sus dependencias. Registrar los hallazgos de pruebas en el episodio y actualizar decisiones sólo con instrucciones expresas.
